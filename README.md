@@ -44,3 +44,6 @@ The code stays simple on purpose — here's what to set up before going live: Th
 
 **Do I need anything besides `INFRAI_API_KEY`?**  
 No — `python3` and the key. `run_example.py` wraps `pdf.generate` in an ordinary HTTPS request, so there is no SDK to install or keep in sync. For a media certificates example that is the entire dependency story.
+
+**Can I drop this into an existing project?**  
+That is the intent: `run_example.py` plus ordinary functions around `pdf.generate`. Copy it in and keep your own error handling.
